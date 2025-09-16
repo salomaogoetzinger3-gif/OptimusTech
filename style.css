@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("/Estilos/header.css");
+@import url("/Estilos/sobrenos.css");
+@import url("/Estilos/metricas.css");
+@import url("/Estilos/vagas.css");
+@import url("/Estilos/depoimentos.css");
+@import url("/Estilos/formulario.css");
+@import url("/Estilos/footer.css");
+
+
+
+:root{
+    --branco: #FFFFFF;
+    --cinza:#667085;
+    --fonte-principal: "Inter", sans-serif;
+    --vermelho: #8E2424;
+    --cinza-preto:#101828;
+    --vermelho-claro: #8E24240D;
+    --cinza-bordas:#EAECF0;
+    --cinza-claro: #F9FAFB;
+}
+
+body{
+    font-size: 18px;
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+}
+

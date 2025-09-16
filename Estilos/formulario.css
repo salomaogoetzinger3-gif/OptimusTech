@@ -1,0 +1,44 @@
+.formulario{
+    text-align: center;
+    padding: 2em 0;
+}
+
+.formulario__titulo{
+    font-size: 36px;
+    font-weight: 600;
+    margin: 2em 0 1em 0;
+}
+
+.formulario__texto{
+    font-size: 20px;
+    color: var(--cinza);
+    margin-bottom: 2em;
+}
+
+.formulario__email{
+    display: flex;
+    justify-content: center;
+    width: 95%;
+    align-items: center;
+}
+
+.formulario__email1{
+    padding: 1.2em 5em;
+    margin: 0 3em;
+    border-radius: 0.5em;
+}
+
+.formulario__email1::placeholder{
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+.formulario__cadastrar{
+    text-decoration: none;
+    color: var(--branco);
+    background: var(--vermelho);
+    border-radius: 0.5em;
+    padding: 0.9em;
+}

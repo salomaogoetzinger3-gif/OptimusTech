@@ -1,0 +1,28 @@
+.metricas{
+    margin: 0 8em;
+    margin-bottom: 6em;
+}
+
+.metricas__lista{
+    display: flex;
+}
+
+.metricas__itens{
+    padding: 0 3em;
+}
+
+.metricas__numero{
+    color: var(--vermelho);
+    font-size: 60px;
+    font-weight: 600;
+}
+
+.metricas__titulo{
+    color: var(--cinza-preto);
+    margin: 1em 0;
+}
+
+.metricas__texto{
+    font-size: 14px;
+    color: var(--cinza);
+}

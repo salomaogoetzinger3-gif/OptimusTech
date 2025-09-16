@@ -1,0 +1,45 @@
+.cabecalho{
+    background-color: var(--branco);
+    display: flex;
+    margin: 1em 4em;
+    align-items: center;
+}
+
+.cabecalho__container{
+    display: flex;
+    padding: 0 10em;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+}
+.cabecalho__logo{
+    padding: 0 0.4em;
+}
+
+.cabecalho__titulo{
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.cabecalho__container-cadastro{
+    display: flex;
+    margin-left: 10em;
+    font-size: 16px;
+    font-weight: 500;
+    align-items: center;
+}
+
+.cabecalho__link{
+    text-decoration: none;
+    color: var(--cinza);
+    padding: 0 1em;
+}
+
+.cabecalho__link-link{
+    text-decoration: none;
+    background: var(--vermelho);
+    padding: 0.9em;
+    color: var(--branco);
+    border-radius: 8px;
+}
